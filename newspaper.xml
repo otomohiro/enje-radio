@@ -10,10 +10,19 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月16日</title>
+      <description>地平線日報は月面共和国と霧海連邦の航路標識共通化、菌糸建材の新工房、橇文庫の冬巡回。霧塔日報は風籠便の冬ダイヤ、鈴角鹿の来訪、方言詠唱の公開検証をお届けします。</description>
+      <pubDate>Wed, 16 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-16.mp3" length="2690157" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-16</guid>
+      <itunes:duration>00:05:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月15日</title>
       <description>地平線日報は空中都市同士の雨水融通協定など、霧塔日報は霧賀状の受付開始など。縁寿とさくたろうの掛け合いで。</description>
       <pubDate>Tue, 15 Dec 2026 06:45:00 +0900</pubDate>
-      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-15.mp3" length="6745965" type="audio/mpeg"/>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-15.mp3" length="2698221" type="audio/mpeg"/>
       <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-15</guid>
       <itunes:duration>00:05:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -22,7 +31,7 @@
       <title>今朝の架空新聞 2026年12月14日</title>
       <description>地平線日報は月面共和国とカラハールの郵便条約改定など、霧塔日報は渓谷の村に架かる霧橋など。縁寿とさくたろうの掛け合いで。</description>
       <pubDate>Mon, 14 Dec 2026 06:45:00 +0900</pubDate>
-      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-14.mp3" length="6945165" type="audio/mpeg"/>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-14.mp3" length="2777901" type="audio/mpeg"/>
       <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-14</guid>
       <itunes:duration>00:05:47</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
