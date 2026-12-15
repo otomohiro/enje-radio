@@ -10,10 +10,19 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月16日</title>
+      <description>昼寝を踏まれて「モケッ」と鳴いたペンギンのヒナ、週5日会っても毎回大喜びのあおくんとおじいちゃん、噴水を見て「うみー！」と連呼する埼玉の子。縁寿とさくたろうの掛け合いで。</description>
+      <pubDate>Wed, 16 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-16.mp3" length="1881837" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-16</guid>
+      <itunes:duration>00:03:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月15日</title>
       <description>93歳の願いを叶えたロバのパーシー、動じない北海道犬の母犬こゆき、人口より家の多いジンジャーブレッドの町。</description>
       <pubDate>Tue, 15 Dec 2026 06:30:00 +0900</pubDate>
-      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-15.mp3" length="4775565" type="audio/mpeg"/>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-15.mp3" length="1910061" type="audio/mpeg"/>
       <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-15</guid>
       <itunes:duration>00:03:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
