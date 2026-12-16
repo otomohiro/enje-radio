@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月17日</title>
+      <description>ホームページ作成の仕組みMovable TypeとPowerCMSの穴、Chromeの新たな修正236件、マイナンバーカード更新をかたる偽メールへの注意。</description>
+      <pubDate>Thu, 17 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-17.mp3" length="1885485" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-17</guid>
+      <itunes:duration>00:03:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>毎日のセキュリティ注意ニュース 2026年12月16日</title>
       <description>国内でも被害が出たMicrosoftサーバーの穴の続報（更新後は機械そのものの再起動が必要）、Chromeの大きな更新と開き直しの注意、年末年始の休み前の連絡先・入口・電源の確認。</description>
       <pubDate>Wed, 16 Dec 2026 06:35:00 +0900</pubDate>

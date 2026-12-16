@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月17日</title>
+      <description>地平線日報は深海共和国とエルヴィオの貨物便増便、夢中契約の公証相互承認、灯台守の交代式。霧塔日報は配達使い魔のお休み札、雪かきゴーレム三代目の目覚め、冬至の公開観測会。</description>
+      <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-17.mp3" length="2832621" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-17</guid>
+      <itunes:duration>00:05:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月16日</title>
       <description>地平線日報は月面共和国と霧海連邦の航路標識共通化、菌糸建材の新工房、橇文庫の冬巡回。霧塔日報は風籠便の冬ダイヤ、鈴角鹿の来訪、方言詠唱の公開検証をお届けします。</description>
       <pubDate>Wed, 16 Dec 2026 06:45:00 +0900</pubDate>

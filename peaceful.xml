@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月17日</title>
+      <description>障子を破って登場するポメラニアンのくぅちゃん、自分で布団を整えるマレーグマのアラタキくん、絵本を懐かしがった20歳の息子さんの話を紹介します。</description>
+      <pubDate>Thu, 17 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-17.mp3" length="1923117" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-17</guid>
+      <itunes:duration>00:04:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月16日</title>
       <description>昼寝を踏まれて「モケッ」と鳴いたペンギンのヒナ、週5日会っても毎回大喜びのあおくんとおじいちゃん、噴水を見て「うみー！」と連呼する埼玉の子。縁寿とさくたろうの掛け合いで。</description>
       <pubDate>Wed, 16 Dec 2026 06:30:00 +0900</pubDate>
