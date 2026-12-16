@@ -4,5 +4,6 @@
 自前ポッドキャストRSS置き場。GitHub Pagesで公開している。
 
 - security.xml / newspaper.xml / peaceful.xml: RSSフィード
-- audio/*.mp3.b64, covers/*.jpg.b64: base64化した音声・カバー
-  （push経路がUTF-8テキスト専用のため。GitHub Actionsがデコードしてgh-pagesへ配置する）
+- audio/*.mp3.b64.NNN, covers/*.jpg.b64.NNN: base64化して分割した音声・カバー
+  （push経路がUTF-8テキスト専用でサイズ上限もあるため。GitHub Actionsが
+  チャンクを連結・デコードしてgh-pagesへ配置する）
