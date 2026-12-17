@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>毎日のセキュリティ注意ニュース</title>
+    <link>https://otomohiro.github.io/enje-radio/</link>
+    <description>自治体インフラ寄りのセキュリティ注意喚起を、専門用語少なめで毎朝伝える。ホストは縁寿。</description>
+    <language>ja</language>
+    <itunes:author>縁寿</itunes:author>
+    <itunes:image href="https://otomohiro.github.io/enje-radio/covers/security.jpg"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月18日</title>
+      <description>シスコの入口機器の穴は悪用確認済みで回避策なし。さぬき市の防災システム停止と、委託先チャットの乗っ取りから学ぶ確認ポイント。</description>
+      <pubDate>Fri, 18 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-18.mp3" length="2133741" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-18</guid>
+      <itunes:duration>00:04:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月17日</title>
+      <description>ホームページ作成の仕組みMovable TypeとPowerCMSの穴、Chromeの新たな修正236件、マイナンバーカード更新をかたる偽メールへの注意。</description>
+      <pubDate>Thu, 17 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-17.mp3" length="1885485" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-17</guid>
+      <itunes:duration>00:03:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月16日</title>
+      <description>国内でも被害が出たMicrosoftサーバーの穴の続報（更新後は機械そのものの再起動が必要）、Chromeの大きな更新と開き直しの注意、年末年始の休み前の連絡先・入口・電源の確認。</description>
+      <pubDate>Wed, 16 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-16.mp3" length="1985901" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-16</guid>
+      <itunes:duration>00:04:08</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月15日</title>
+      <description>F5 BIG-IPなど入口機器の穴と委託先含めた確認、iPhoneの大きな更新、漏れた鍵でAIを使われ高額請求が来る事例への対策。</description>
+      <pubDate>Tue, 15 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-15.mp3" length="1949037" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-15</guid>
+      <itunes:duration>00:04:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月14日</title>
+      <description>悪用確認済みのMicrosoft製品の穴への定例外更新、Adobe Acrobat/Readerの更新、年末の宅配・還付金を装うSMSへの注意。</description>
+      <pubDate>Mon, 14 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-14.mp3" length="2103405" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-14</guid>
+      <itunes:duration>00:04:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
