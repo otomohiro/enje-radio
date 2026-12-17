@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月18日</title>
+      <description>シスコの入口機器の穴は悪用確認済みで回避策なし。さぬき市の防災システム停止と、委託先チャットの乗っ取りから学ぶ確認ポイント。</description>
+      <pubDate>Fri, 18 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-18.mp3" length="2133741" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-18</guid>
+      <itunes:duration>00:04:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>毎日のセキュリティ注意ニュース 2026年12月17日</title>
       <description>ホームページ作成の仕組みMovable TypeとPowerCMSの穴、Chromeの新たな修正236件、マイナンバーカード更新をかたる偽メールへの注意。</description>
       <pubDate>Thu, 17 Dec 2026 06:35:00 +0900</pubDate>

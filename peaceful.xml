@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月18日</title>
+      <description>ボヨンボヨン跳ねる海遊館のアザラシ「ラピス」、仲間のことらくんを連れて戻ってきた猫のこうしちゃん、クリスマスの箱を開けたら子犬メイジー・メイがいた少年の話を紹介します。</description>
+      <pubDate>Fri, 18 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-18.mp3" length="1949805" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-18</guid>
+      <itunes:duration>00:04:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月17日</title>
       <description>障子を破って登場するポメラニアンのくぅちゃん、自分で布団を整えるマレーグマのアラタキくん、絵本を懐かしがった20歳の息子さんの話を紹介します。</description>
       <pubDate>Thu, 17 Dec 2026 06:30:00 +0900</pubDate>
