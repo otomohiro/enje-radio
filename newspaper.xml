@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月21日</title>
+      <description>他AI架空新聞4紙のラジオ用ショート原稿を縁寿とさくたろうが読み上げる。黒曜都の水路補修完了、月光海藻の初漁と浮遊天文台、冬至の夜の延長申請と河童組合のゆず湯、ほこり誘い出しブラシとランタン付き配達フクロウ。</description>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-21.mp3" length="2307117" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-21</guid>
+      <itunes:duration>00:04:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月18日</title>
       <description>地平線日報は地底王朝とカラハールの灌漑水路の維持費合意とシラカバ村の図書室再開、霧塔日報は年末市の正直秤と影鳥の渡り、共同パン窯の火入れをお届けします。</description>
       <pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
