@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月22日</title>
+      <description>冬至の日に合わせた智光山公園こども動物園のゆず風呂、岩殿寺のだるまの目入れ、東京や各地の初雪の便りを、縁寿とさくたろうが紹介します。</description>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-22.mp3" length="4294125" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-22</guid>
+      <itunes:duration>00:08:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月18日</title>
       <description>ボヨンボヨン跳ねる海遊館のアザラシ「ラピス」、仲間のことらくんを連れて戻ってきた猫のこうしちゃん、クリスマスの箱を開けたら子犬メイジー・メイがいた少年の話を紹介します。</description>
       <pubDate>Fri, 18 Dec 2026 06:30:00 +0900</pubDate>

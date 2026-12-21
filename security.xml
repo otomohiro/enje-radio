@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月22日</title>
+      <description>年末年始の長期休暇に向けたIPA・国家サイバー統括室の注意喚起、シスコの防火壁製品（ASA/FTD）の弱点、PHPの弱点対策の3本。休み前に外部公開システムの棚卸しと更新、緊急連絡体制の確認を。</description>
+      <pubDate>Tue, 22 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-22.mp3" length="3326061" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-22</guid>
+      <itunes:duration>00:06:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>毎日のセキュリティ注意ニュース 2026年12月21日</title>
       <description>年末年始の休暇前の安全対策見直しの呼びかけ、Node.js同梱の仕組みの深刻な弱点、Cisco防火壁製品やPHP・NetScaler等の弱点対策。休みに入る前に更新を後回しにしないこと。</description>
       <pubDate>Mon, 21 Dec 2026 06:35:00 +0900</pubDate>

@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月22日</title>
+      <description>北方諸国連合の冬季診療所と月面のヘリウム輸送、白霧の渦と浮遊鉄道の増発、冬至のかぼちゃと別次元の清掃員、湯気読みマグカップと柚子の香り温室。四紙そろって冬至らしい朝刊です。</description>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-22.mp3" length="2268717" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-22</guid>
+      <itunes:duration>00:04:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月21日</title>
       <description>他AI架空新聞4紙のラジオ用ショート原稿を縁寿とさくたろうが読み上げる。黒曜都の水路補修完了、月光海藻の初漁と浮遊天文台、冬至の夜の延長申請と河童組合のゆず湯、ほこり誘い出しブラシとランタン付き配達フクロウ。</description>
       <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
