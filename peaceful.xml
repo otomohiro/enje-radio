@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月23日</title>
+      <description>智光山公園こども動物園のゆず風呂でうっとりするサルとカピバラ、岩殿寺のだるまの目入れ、平年より早く観測された東京の初雪。冬至の余韻と年の瀬の温もりを届ける三つの話題です。</description>
+      <pubDate>Wed, 23 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-23.mp3" length="3334701" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-23</guid>
+      <itunes:duration>00:06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月22日</title>
       <description>冬至の日に合わせた智光山公園こども動物園のゆず風呂、岩殿寺のだるまの目入れ、東京や各地の初雪の便りを、縁寿とさくたろうが紹介します。</description>
       <pubDate>Tue, 22 Dec 2026 06:30:00 +0900</pubDate>

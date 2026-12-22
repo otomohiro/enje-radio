@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月23日</title>
+      <description>Movable Typeの複数の弱点、長崎県の防災情報システムへの不正侵入、ふるさと納税の外部委託先サイバーレコードへの攻撃について。古い道具と土台の弱点、委託先の認証管理の点検を呼びかけます。</description>
+      <pubDate>Wed, 23 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-23.mp3" length="3828333" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-23</guid>
+      <itunes:duration>00:07:58</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>毎日のセキュリティ注意ニュース 2026年12月22日</title>
       <description>年末年始の長期休暇に向けたIPA・国家サイバー統括室の注意喚起、シスコの防火壁製品（ASA/FTD）の弱点、PHPの弱点対策の3本。休み前に外部公開システムの棚卸しと更新、緊急連絡体制の確認を。</description>
       <pubDate>Tue, 22 Dec 2026 06:35:00 +0900</pubDate>
