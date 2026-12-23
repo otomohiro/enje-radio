@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月24日</title>
+      <description>旧様式乗車券の照会窓口拡大と黒曜都水路の通水試験、二百年ものの石橋補修と夜光蛾の調査、そりの屋根上着陸許可と古い鍵の買い取り、溶けない粉砂糖ツリーと聖夜の静寂カーテン。四紙そろって聖夜モードの朝刊です。</description>
+      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-24.mp3" length="2151789" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-24</guid>
+      <itunes:duration>00:04:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月23日</title>
       <description>黒曜都の北側水路通水試験と冬季診療所、リュネス鉱区の輝石鉱脈と古代樹の植樹、水曜日が増える予備ページ付きカレンダーと都市型トナカイ便、年末あいさつ自動添削ペンと保温ポケット付きかご。四紙の目玉を縁寿とさくたろうが読み上げます。</description>
       <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>

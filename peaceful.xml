@@ -10,10 +10,19 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月24日</title>
+      <description>クリスマスイブの朝に、水族館で泳ぐサンタダイバー、冬の夜空のクリスマスツリー星団、世界中からサンタクロースへ届く手紙の話題をお届けします。</description>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-24.mp3" length="4241901" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-24</guid>
+      <itunes:duration>00:08:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月23日</title>
       <description>智光山公園こども動物園のゆず風呂でうっとりするサルとカピバラ、岩殿寺のだるまの目入れ、平年より早く観測された東京の初雪。冬至の余韻と年の瀬の温もりを届ける三つの話題です。</description>
       <pubDate>Wed, 23 Dec 2026 06:30:00 +0900</pubDate>
-      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-23.mp3" length="3334701" type="audio/mpeg"/>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-23.mp3" length="3337965" type="audio/mpeg"/>
       <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-23</guid>
       <itunes:duration>00:06:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
