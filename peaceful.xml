@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月25日</title>
+      <description>間違い電話から始まったNORADのサンタクロース追跡、旭山動物園のペンギンの散歩、本屋さんの本の福袋。クリスマスの朝にぴったりな、ほっとする話題を三つお届けします。</description>
+      <pubDate>Fri, 25 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-25.mp3" length="4562541" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-25</guid>
+      <itunes:duration>00:09:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月24日</title>
       <description>クリスマスイブの朝に、水族館で泳ぐサンタダイバー、冬の夜空のクリスマスツリー星団、世界中からサンタクロースへ届く手紙の話題をお届けします。</description>
       <pubDate>Thu, 24 Dec 2026 06:30:00 +0900</pubDate>

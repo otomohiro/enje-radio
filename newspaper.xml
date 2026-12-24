@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月25日</title>
+      <description>空中農園連合が冬の葉菜を七都市へ共同出荷し、北天には青い尾星。餅つきの自律回転石臼に抱負クレジットの審査厳格化、魔法界では余りパイ保温箱と静電気をなくす図書館ブランケットが話題です。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-25.mp3" length="2117037" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-25</guid>
+      <itunes:duration>00:04:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月24日</title>
       <description>旧様式乗車券の照会窓口拡大と黒曜都水路の通水試験、二百年ものの石橋補修と夜光蛾の調査、そりの屋根上着陸許可と古い鍵の買い取り、溶けない粉砂糖ツリーと聖夜の静寂カーテン。四紙そろって聖夜モードの朝刊です。</description>
       <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>

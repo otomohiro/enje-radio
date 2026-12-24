@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>毎日のセキュリティ注意ニュース 2026年12月25日</title>
+      <description>Movable Typeの悪用が確認された脆弱性、iPhone・iPadとServiceNowの悪用注意喚起、年末年始の長期休暇に向けたIPA・国家サイバー統括室の注意喚起の3本。担当ページの異常はスクショを残して広報・情報政策課へ、端末の更新は先送りせず、名簿や住民データは規定外の経路に移さないこと。</description>
+      <pubDate>Fri, 25 Dec 2026 06:35:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/security-2026-12-25.mp3" length="2701101" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:security:2026-12-25</guid>
+      <itunes:duration>00:05:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>毎日のセキュリティ注意ニュース 2026年12月24日</title>
       <description>マイナポータルの自治体向け電子申請等をめぐる不正アクセスの可能性、外部委託先・システム基盤を通じた情報漏洩事例の相次ぐ報告、年末年始の安全対策と能動的サイバー防御の運用を扱います。見慣れない画面や急な別経路の共有依頼は、勝手に触らず契約窓口や情報担当へ確かめることが要点です。</description>
       <pubDate>Thu, 24 Dec 2026 06:35:00 +0900</pubDate>
