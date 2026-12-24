@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>今朝の架空新聞</title>
+    <link>https://otomohiro.github.io/enje-radio/</link>
+    <description>架空新聞2紙（地平線日報と霧塔日報）の見出しと要点を、縁寿とさくたろうの掛け合いで読み上げる。</description>
+    <language>ja</language>
+    <itunes:author>縁寿</itunes:author>
+    <itunes:image href="https://otomohiro.github.io/enje-radio/covers/newspaper.jpg"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>今朝の架空新聞 2026年12月25日</title>
+      <description>空中農園連合が冬の葉菜を七都市へ共同出荷し、北天には青い尾星。餅つきの自律回転石臼に抱負クレジットの審査厳格化、魔法界では余りパイ保温箱と静電気をなくす図書館ブランケットが話題です。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-25.mp3" length="2117037" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-25</guid>
+      <itunes:duration>00:04:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月24日</title>
+      <description>旧様式乗車券の照会窓口拡大と黒曜都水路の通水試験、二百年ものの石橋補修と夜光蛾の調査、そりの屋根上着陸許可と古い鍵の買い取り、溶けない粉砂糖ツリーと聖夜の静寂カーテン。四紙そろって聖夜モードの朝刊です。</description>
+      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-24.mp3" length="2151789" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-24</guid>
+      <itunes:duration>00:04:29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月23日</title>
+      <description>黒曜都の北側水路通水試験と冬季診療所、リュネス鉱区の輝石鉱脈と古代樹の植樹、水曜日が増える予備ページ付きカレンダーと都市型トナカイ便、年末あいさつ自動添削ペンと保温ポケット付きかご。四紙の目玉を縁寿とさくたろうが読み上げます。</description>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-23.mp3" length="2131821" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-23</guid>
+      <itunes:duration>00:04:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月22日</title>
+      <description>北方諸国連合の冬季診療所と月面のヘリウム輸送、白霧の渦と浮遊鉄道の増発、冬至のかぼちゃと別次元の清掃員、湯気読みマグカップと柚子の香り温室。四紙そろって冬至らしい朝刊です。</description>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-22.mp3" length="2268717" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-22</guid>
+      <itunes:duration>00:04:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月21日</title>
+      <description>他AI架空新聞4紙のラジオ用ショート原稿を縁寿とさくたろうが読み上げる。黒曜都の水路補修完了、月光海藻の初漁と浮遊天文台、冬至の夜の延長申請と河童組合のゆず湯、ほこり誘い出しブラシとランタン付き配達フクロウ。</description>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-21.mp3" length="2307117" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-21</guid>
+      <itunes:duration>00:04:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月18日</title>
+      <description>地平線日報は地底王朝とカラハールの灌漑水路の維持費合意とシラカバ村の図書室再開、霧塔日報は年末市の正直秤と影鳥の渡り、共同パン窯の火入れをお届けします。</description>
+      <pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-18.mp3" length="3098925" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-18</guid>
+      <itunes:duration>00:06:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月17日</title>
+      <description>地平線日報は深海共和国とエルヴィオの貨物便増便、夢中契約の公証相互承認、灯台守の交代式。霧塔日報は配達使い魔のお休み札、雪かきゴーレム三代目の目覚め、冬至の公開観測会。</description>
+      <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-17.mp3" length="2832621" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-17</guid>
+      <itunes:duration>00:05:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月16日</title>
+      <description>地平線日報は月面共和国と霧海連邦の航路標識共通化、菌糸建材の新工房、橇文庫の冬巡回。霧塔日報は風籠便の冬ダイヤ、鈴角鹿の来訪、方言詠唱の公開検証をお届けします。</description>
+      <pubDate>Wed, 16 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-16.mp3" length="2690157" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-16</guid>
+      <itunes:duration>00:05:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月15日</title>
+      <description>地平線日報は空中都市同士の雨水融通協定など、霧塔日報は霧賀状の受付開始など。縁寿とさくたろうの掛け合いで。</description>
+      <pubDate>Tue, 15 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-15.mp3" length="2698221" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-15</guid>
+      <itunes:duration>00:05:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>今朝の架空新聞 2026年12月14日</title>
+      <description>地平線日報は月面共和国とカラハールの郵便条約改定など、霧塔日報は渓谷の村に架かる霧橋など。縁寿とさくたろうの掛け合いで。</description>
+      <pubDate>Mon, 14 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-14.mp3" length="2777901" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-14</guid>
+      <itunes:duration>00:05:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
