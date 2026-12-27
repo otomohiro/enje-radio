@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>平和ニュース 2026年12月28日</title>
+      <description>函館のサル山温泉でうっとり温まるニホンザル、澄んだ冬の朝空に輝く星と月、大晦日の除夜の鐘に向けたお寺の丁寧な準備のお話。</description>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/peaceful-2026-12-28.mp3" length="3360045" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:peaceful:2026-12-28</guid>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>平和ニュース 2026年12月25日</title>
       <description>間違い電話から始まったNORADのサンタクロース追跡、旭山動物園のペンギンの散歩、本屋さんの本の福袋。クリスマスの朝にぴったりな、ほっとする話題を三つお届けします。</description>
       <pubDate>Fri, 25 Dec 2026 06:30:00 +0900</pubDate>

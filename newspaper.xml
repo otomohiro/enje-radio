@@ -10,6 +10,15 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>今朝の架空新聞 2026年12月28日</title>
+      <description>空中農園連合の冬季葉菜出荷と白樺道の冬季診療所、北天の青い尾星と雲上郵便船の増便、書類先送り窓口と除夜の鐘の後悔専用枠、のびない魔力麺と音の鳴らないお年玉袋。</description>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <enclosure url="https://otomohiro.github.io/enje-radio/audio/newspaper-2026-12-28.mp3" length="2113581" type="audio/mpeg"/>
+      <guid isPermaLink="false">urn:enje-radio:newspaper:2026-12-28</guid>
+      <itunes:duration>00:04:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>今朝の架空新聞 2026年12月25日</title>
       <description>空中農園連合が冬の葉菜を七都市へ共同出荷し、北天には青い尾星。餅つきの自律回転石臼に抱負クレジットの審査厳格化、魔法界では余りパイ保温箱と静電気をなくす図書館ブランケットが話題です。</description>
       <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
